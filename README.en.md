@@ -9,6 +9,14 @@ A product design methodology built for designers and AI to use together. It reco
 
 > **Note on Repository Language:** The knowledge base documents and directory names in this repository are authored primarily in Simplified Chinese (UTF-8 Markdown), while external reference CSV datasets in `设计知识库/外部参考/UI-UX-Pro-Max/` remain in English. All links below resolve directly to the corresponding repository files.
 
+## Using SLD for UI design
+
+Use `@sld design` to start or `@sld design upd` to revise an existing deliverable. Updating a design from a prototype belongs in this workflow. `@sld handoff` prepares a handoff and `@sld resume` resumes work. In compatible [SLD clients](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin/blob/main/README.en.md), `@sld review` updates the same review card and `@sld learn 03` extracts a lesson from issue 03. Keep a personal copy on the original platform or choose a folder for Markdown.
+
+Sharing is optional and off by default. The first prompt offers **Keep to myself** or **I agree to help improve SLD**. Help and consent use Simplified Chinese or English. SLD won’t access private materials without permission or include the original work or conversations in feedback. Anyone, including you, can view the [review statistics](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/design/review) and [de-identified lessons](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/design/learn) shared with execution details to help improve SLD. `@sld feedback off` stops future sharing. Existing posts remain public.
+
+Only methods reviewed and adopted by the maintainer and published in this library can affect the workflow. Community submissions never change the rules automatically.
+
 ## Project Architecture
 
 ```text

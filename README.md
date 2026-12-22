@@ -7,6 +7,14 @@
 > [!NOTE]
 > **公开版说明**：出于公司机密原因，本公开仓库不包含参考设计链接（Figma）与参考设计图（PNG），案例与产品档案仅保留脱敏后的文字记录与通用设计方法。这不影响将本仓库用于新产品设计、界面评审与 AI 协作。
 
+## 用 SLD 处理UI 设计
+
+用 `@sld design` 开始制作，`@sld design upd` 修改已有稿件。按原型修改设计稿也走这条流程。`@sld handoff` 整理交接，`@sld resume` 恢复任务。在支持这些功能的 [SLD 客户端](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin)中，`@sld review` 原位更新复盘卡，`@sld learn 03` 从问题 03 提炼经验。个人副本写回原平台，无可写平台时可选目录保存 Markdown。
+
+公开分享默认关闭。首次可选「仅自己保留」或「同意帮助改进SLD」。指令帮助和授权提供简体中文及英语。SLD 不会擅自读取私人资料，反馈中不含原稿或对话。授权后分享的运行信息、[复盘统计](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/design/review)和[脱敏经验](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/design/learn)用于改进 SLD，你和其他人都能查看。`@sld feedback off` 停止后续分享，已公开的内容会保留。
+
+社区投稿只供评估。只有经过维护者审核、正式采纳并发布到本库的方法才会影响制作流程。
+
 ## 项目架构
 
 ```text
