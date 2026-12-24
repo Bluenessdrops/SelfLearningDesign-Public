@@ -24,7 +24,7 @@ SelfLearningDesign-Public/
 ├── README.md             Project overview and user guide (Simplified Chinese)
 ├── README.en.md          Project overview and user guide (English)
 ├── AGENTS.md             Task routing, selective reading, and write-back rules for AI
-├── LICENSE               GPL-3.0 open-source license for the main repository
+├── LICENSE               CC BY-NC 4.0 noncommercial license for the main repository
 │
 ├── 设计基准/             Foundational aesthetic principles preserved for future comparison
 ├── 设计理论/             Theories on visual beauty, value trade-offs, and dynamic multi-scale perception
@@ -200,11 +200,13 @@ Formerly named `codexDesign`; maintained going forward at [Bluenessdrops/SelfLea
 - **2026-12-11 · Pollution Detection & Recovery:** Added protected benchmark snapshots, provenance tracing, suspect/deprecated registries, rollback workflows, and regression rules. See [System Changelog](项目维护/体系变更记录.md) and [Health Check Log](项目维护/健康检查记录.md).
 - **2026-12-12 · v1.3.0 Suspected Defect Diagnosis & Aesthetic Reasoning:** Added symptom-based lookup, value trade-off reasoning, multi-scale observation, and review error analysis, keeping CONKI's initial blind review separate from four post-feedback re-evaluations.
 
-## 7. Open-Source License & Third-Party Credits
+## 7. License & Third-Party Credits
 
 ### Repository License
 
-The original design methodology, theories, guidelines, templates, aesthetic calibration frameworks, and case review documents in this repository are licensed under the **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)**. Any modified versions or derivative works distributed based on the main content of this repository must be released open-source under the same license. Due to company confidentiality reasons, reference design screenshots and reference design links have been excluded from this public repository.
+Copyright © 2026 Bluenessdrops
+
+The original design methodology, theories, guidelines, templates, aesthetic calibration frameworks, and case review documents in this repository are licensed under the **[Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE)** (`CC-BY-NC-4.0`). Sharing and adaptation are permitted strictly for personal study, research, and other **noncommercial purposes** with proper attribution; **any commercial use is prohibited** (including internal business use by commercial organizations). Due to company confidentiality reasons, reference design screenshots and reference design links have been excluded from this repository.
 
 ### Third-Party Open-Source Projects & Data Provenance
 
