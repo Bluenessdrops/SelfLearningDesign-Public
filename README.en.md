@@ -11,13 +11,13 @@ A product design methodology built for designers and AI to use together. It reco
 
 ## Using SLD for UI design
 
-[Install SLD 0.18.0 or switch sources](https://github.com/Bluenessdrops/SLD-Plugin/blob/main/README.en.md#codex). Use `@sld update` to check the version and `@sld help` for commands. Send `@sld` to choose design, requirements or help. Review hooks in Codex if prompted. Follow the instructions for your own client.
+[Install SLD 0.18.1 or switch sources](https://github.com/Bluenessdrops/SLD-Plugin/blob/main/README.en.md#codex). Use `@sld update` to check the version and `@sld help` for commands. Send `@sld` to choose design, requirements or help. Review hooks in Codex if prompted. Follow the instructions for your own client.
 
 Use `@sld design` or `@sld des` to create or revise UI. Check nested resizing, long labels, icon proportions and full rounding. Review recurring issues and confirm the result on the canvas. Use the [requirements library](https://github.com/Bluenessdrops/PRD-VisualizedSkills-Public/blob/main/README.en.md) for wireframes.
 
 Save progress with `@sld hf`. Use `@sld res` to review open items, changes and handoff details. Run `@sld rev` to review work and `@sld learn` to propose lessons. When finished, use `@sld arc` to archive and `@sld list arc` to browse.
 
-This library publishes reviewed methods only. Keep personal reviews and project materials locally or in an authorized private workspace. Live community submissions are disabled in 0.18.0. Use `@sld feedback status` to check availability.
+This library publishes reviewed methods only. Keep personal reviews and project materials locally or in an authorized private workspace. Live community submissions are disabled in 0.18.1. Use `@sld feedback status` to check availability.
 
 ## Project Architecture
 
