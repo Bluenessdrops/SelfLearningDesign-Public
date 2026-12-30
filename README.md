@@ -9,7 +9,7 @@
 
 ## 用 SLD 处理UI 设计
 
-用 `@sld design` 开始制作，`@sld design upd` 修改已有稿件。按原型修改设计稿也走这条流程。`@sld handoff` 整理交接，`@sld resume` 恢复任务。在支持这些功能的 [SLD 客户端](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin)中，`@sld review` 原位更新复盘卡，`@sld learn 03` 从问题 03 提炼经验。个人副本写回原平台，无可写平台时可选目录保存 Markdown。
+用 `@sld design` 开始制作，`@sld design upd` 修改已有稿件。按原型修改设计稿也走这条流程。`@sld handoff` 整理交接，`@sld resume` 恢复任务。在支持这些功能的 [SLD 客户端](https://github.com/Bluenessdrops/SLD-Plugin)中，`@sld review` 原位更新复盘卡，`@sld learn 03` 从问题 03 提炼经验。个人副本写回原平台，无可写平台时可选目录保存 Markdown。
 
 公开分享默认关闭。首次可选「仅自己保留」或「同意帮助改进SLD」。指令帮助和授权提供简体中文及英语。SLD 不会擅自读取私人资料，反馈中不含原稿或对话。授权后分享的运行信息、[复盘统计](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/design/review)和[脱敏经验](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/design/learn)用于改进 SLD，你和其他人都能查看。`@sld feedback off` 停止后续分享，已公开的内容会保留。
 
